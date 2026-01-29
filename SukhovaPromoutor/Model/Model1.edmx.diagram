@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="0ea95c247956496d842f092659017ffb" Name="Diagram1">
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Clients" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.EventPromoters" Width="1.5" PointX="5.25" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Events" Width="1.5" PointX="3" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.EventTypes" Width="1.5" PointX="0.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Payments" Width="1.5" PointX="8.25" PointY="10.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Promoters" Width="1.5" PointX="3" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Reports" Width="1.5" PointX="3" PointY="18.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Tasks" Width="1.5" PointX="5.25" PointY="15.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Сухова_ПромоуторскоеАгенствоModel.Users" Width="1.5" PointX="0.75" PointY="10" IsExpanded="true" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__EventProm__Event__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__EventProm__Promo__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Events__ManagerI__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Events__TypeID__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Payments__EventI__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Tasks__EventID__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Payments__Promot__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Promoters__UserI__3C69FB99" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Tasks__PromoterI__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="Сухова_ПромоуторскоеАгенствоModel.FK__Reports__Generat__59FA5E80" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

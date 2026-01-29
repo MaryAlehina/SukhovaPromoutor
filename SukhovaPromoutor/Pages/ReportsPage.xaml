@@ -1,0 +1,83 @@
+﻿<Page x:Class="SukhovaPromoutor.Pages.ReportsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SukhovaPromoutor.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Отчеты">
+    <Grid Background="White" Margin="10">
+        <StackPanel>
+            <TextBlock Text="Отчеты и статистика" 
+                      FontSize="24" 
+                      FontWeight="Bold" 
+                      Foreground="#4B0082"
+                      Margin="0,0,0,20"/>
+
+            <!-- Выбор типа отчета -->
+            <Border Background="#F5F5F5" Padding="10" CornerRadius="5">
+                <StackPanel>
+                    <TextBlock Text="Выберите тип отчета:" 
+                              FontSize="16" 
+                              FontWeight="Bold"
+                              Margin="0,0,0,10"/>
+
+                    <ComboBox x:Name="ReportTypeComboBox" 
+                             Height="35" 
+                             FontSize="14">
+                        <ComboBoxItem Content="Отчет по мероприятиям" IsSelected="True"/>
+                        <ComboBoxItem Content="Отчет по промоутерам"/>
+                        <ComboBoxItem Content="Финансовый отчет"/>
+                        <ComboBoxItem Content="Отчет по эффективности"/>
+                    </ComboBox>
+                </StackPanel>
+            </Border>
+
+            <!-- Отображение отчета -->
+            <Border BorderBrush="#CCCCCC" 
+                   BorderThickness="1" 
+                   Margin="0,20,0,0" 
+                   Padding="10">
+                <StackPanel>
+                    <TextBlock x:Name="ReportTitleTextBlock" 
+                              Text="Отчет по мероприятиям" 
+                              FontSize="18" 
+                              FontWeight="Bold"
+                              Margin="0,0,0,10"/>
+
+                    <TextBlock x:Name="ReportContentTextBlock" 
+                              TextWrapping="Wrap">
+                        • Всего мероприятий: 12
+                        • Завершено: 8
+                        • В процессе: 3
+                        • Запланировано: 1
+                        • Общий бюджет: 850 000 руб.
+                        • Средняя стоимость мероприятия: 70 833 руб.
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+            <!-- Кнопки экспорта -->
+            <StackPanel Orientation="Horizontal" 
+                       HorizontalAlignment="Right" 
+                       Margin="0,20,0,0">
+                <Button Content="Печать отчета" 
+                       Background="#4B0082" 
+                       Foreground="White"
+                       Padding="15,5" 
+                       Margin="5"/>
+                <Button Content="Сохранить как PDF" 
+                       Background="#DC143C" 
+                       Foreground="White"
+                       Padding="15,5" 
+                       Margin="5"/>
+                <Button Content="Экспорт в Excel" 
+                       Background="#32CD32" 
+                       Foreground="White"
+                       Padding="15,5" 
+                       Margin="5"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>
